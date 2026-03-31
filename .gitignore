@@ -1,0 +1,82 @@
+# ------------------------------
+# OS / Editor
+# ------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+
+.idea/
+*.iml
+.vscode/
+
+# ------------------------------
+# Dart / Flutter
+# ------------------------------
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+
+# Generated API docs
+**/doc/api/
+
+# Build outputs
+build/
+coverage/
+
+# Symbol / obfuscation outputs
+app.*.symbols
+app.*.map.json
+
+# ------------------------------
+# Android / Gradle
+# ------------------------------
+android/.gradle/
+android/local.properties
+android/key.properties
+android/**/GeneratedPluginRegistrant.java
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# ------------------------------
+# iOS / Xcode / CocoaPods
+# ------------------------------
+ios/Flutter/Flutter.podspec
+ios/Flutter/ephemeral/
+ios/Flutter/.last_build_id
+ios/Pods/
+ios/.symlinks/
+ios/DerivedData/
+ios/Runner.xcworkspace/xcuserdata/
+ios/Runner.xcodeproj/xcuserdata/
+ios/Runner.xcodeproj/project.xcworkspace/xcuserdata/
+
+# ------------------------------
+# macOS / Linux / Windows Flutter platform builds
+# ------------------------------
+macos/Flutter/ephemeral/
+macos/Pods/
+linux/flutter/ephemeral/
+windows/flutter/ephemeral/
+
+# ------------------------------
+# Environment / secrets
+# ------------------------------
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+
+# ------------------------------
+# Optional: keep lockfile for apps
+# ------------------------------
+# For Flutter apps, commit pubspec.lock. Leave this commented.
+# pubspec.lock
